@@ -1,0 +1,16 @@
+.DS_Store
+.idea/
+.vscode/
+
+# Python / Backend
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/retail.db
+*.db
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+.env
